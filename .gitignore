@@ -1,0 +1,21 @@
+# Videos — never push large media renders to GitHub
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+
+# Precomputed caches & Python bytecode
+*.npz
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
